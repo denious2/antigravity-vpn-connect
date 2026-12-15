@@ -1,0 +1,16 @@
+# Изолированный профиль Brave (куки, токены, сессии, кэш)
+brave-gemini-profile/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# Логи и временные файлы
+*.log
+*.tmp
+_test_*.cmd
+.DS_Store
+Thumbs.db
